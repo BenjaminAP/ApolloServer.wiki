@@ -1,6 +1,6 @@
 # Welcome to the ApolloServer wiki!
 
-## This is my temlpate project for an Apollo server using graphQL.
+## This is my template project for an Apollo server using graphQL.
 
 ### In this project stack is:
 1. [TypeORM](https://typeorm.io/#/) (for DB connection and annotations)![](https://github.com/typeorm/typeorm/raw/master/resources/logo_big.png)
